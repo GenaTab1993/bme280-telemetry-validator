@@ -1,0 +1,16 @@
+{
+  "validation_passed": true,
+  "sample_count": 10,
+  "anomaly_count": 0,
+  "ambient_temp_mean_c": 24.25,
+  "ambient_temp_std_c": 0.0071,
+  "thermal_drift_c_per_min": -0.0667,
+  "pressure_mean_hpa": 1009.727,
+  "soc_temp_mean_c": 42.77,
+  "stability_metrics": {
+    "tau1_s": 1.0,
+    "adev_tau1_c": 0.00353,
+    "tau2_s": 2.0,
+    "adev_tau2_c": 0.00555
+  }
+}
