@@ -38,3 +38,9 @@ python3 src/telemetry_validator.py
 # Run register-level HAL regression tests
 pytest -v
 ```
+
+## Automated Stability & Allan Deviation Visualization
+
+Generated directly from live Raspberry Pi 3B+ hardware telemetry (`src/plot_stability.py`):
+
+![Thermal Stability and Allan Deviation](docs/stability_report.png)

@@ -98,3 +98,10 @@ def test_allan_deviation_quantifies_noise_floor() -> None:
     stats = compute_allan_deviation(white_noise, sample_interval_s=1.0)
     assert 0.007 < stats["adev_tau1_c"] < 0.013
     assert stats["adev_tau2_c"] < stats["adev_tau1_c"]
+
+
+def test_stability_plot_generation(tmp_path: Path) -> None:
+    from plot_stability import generate_stability_report
+    out_png = generate_stability_report(Path("logs/telemetry_campaign.csv"), tmp_path / "plot.png")
+    assert out_png.exists()
+    assert out_png.stat().st_size > 5000
