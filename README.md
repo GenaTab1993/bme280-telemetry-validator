@@ -22,12 +22,12 @@ Measured directly on physical hardware (`I2C Bus 1`, Address `0x77`, Factory `T1
 
 | Metric | Live Hardware Result |
 | :--- | :--- |
-| **Ambient Temperature Mean** | `24.250 °C` |
-| **Short-Term Stability (`σ`)** | `0.0071 °C` |
-| **Allan Deviation (`τ = 1.0 s`)** | `0.00353 °C` |
-| **Thermal Drift Rate** | `-0.0667 °C/min` |
-| **Barometric Pressure Mean** | `1009.727 hPa` |
-| **SoC Temperature / Undervoltage** | `42.77 °C` / `False (0x0)` |
+| **Ambient Temperature Mean** | `24.429 °C (120s Campaign)` |
+| **Short-Term Stability (`σ`)** | `0.0448 °C` |
+| **Allan Deviation (`τ = 1.0 s`)** | `0.00411 °C (τ=1s) -> 0.00402 °C (τ=2s)` |
+| **Thermal Drift Rate** | `-0.0605 °C/min (8 drift flags caught)` |
+| **Barometric Pressure Mean** | `1009.916 hPa` |
+| **SoC Temperature / Undervoltage** | `42.99 °C` / `False (0x0)` |
 
 ## Quickstart
 
