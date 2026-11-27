@@ -48,3 +48,5 @@ Generated directly from live Raspberry Pi 3B+ hardware telemetry (`src/plot_stab
 ## Real-Time Web Telemetry Dashboard
 
 Includes a lightweight zero-dependency HTTP dashboard (`src/live_dashboard.py`) streaming live 1 Hz register readings, SoC health, and real-time Allan Deviation over the local network (`http://<pi-ip>:8080`).
+
+![Live Web Telemetry Dashboard](https://github.com/GenaTab1993/bme280-telemetry-validator/raw/main/docs/live_dashboard.png)
