@@ -44,3 +44,7 @@ pytest -v
 Generated directly from live Raspberry Pi 3B+ hardware telemetry (`src/plot_stability.py`):
 
 ![Thermal Stability and Allan Deviation](docs/stability_report.png)
+
+## Real-Time Web Telemetry Dashboard
+
+Includes a lightweight zero-dependency HTTP dashboard (`src/live_dashboard.py`) streaming live 1 Hz register readings, SoC health, and real-time Allan Deviation over the local network (`http://<pi-ip>:8080`).
