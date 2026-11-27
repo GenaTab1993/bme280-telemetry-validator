@@ -1,6 +1,6 @@
 # Embedded Hardware & Environmental Telemetry Validator (`BME280` + `Raspberry Pi 3B+`)
 
-![CI Status](https://github.com)
+![CI Status](https://github.com/GenaTab1993/bme280-telemetry-validator/actions/workflows/ci.yml/badge.svg)
 
 A register-level I2C hardware driver, Linux system telemetry collector, and physical stability validation engine built for optical bench and laboratory environment qualification.
 
